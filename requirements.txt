@@ -1,0 +1,9 @@
+google-genai
+pydantic>=2
+scipy
+numpy
+python-dotenv
+openai
+vapi_python
+PyMuPDF
+streamlit
